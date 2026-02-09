@@ -1,0 +1,7 @@
+pyqt5>=5.15.9
+opencv-python>=4.7.0
+numpy>=1.23
+mediapipe==0.10.9
+psutil>=5.9.0
+pyopencl; platform_system == "Windows" or platform_system == "Linux"
+PyOpenGL>=3.1.6
